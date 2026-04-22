@@ -21,7 +21,7 @@ app = get_fast_api_app(
     trace_to_cloud=False,
     a2a=False,
     host="0.0.0.0",
-    port=8000,
+    port=8080,
     reload_agents=False,
 )
-uvicorn.run(app, host="0.0.0.0", port=8000)
+uvicorn.run(app, host="0.0.0.0", port=8080)

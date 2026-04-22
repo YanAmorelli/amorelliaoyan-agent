@@ -3,8 +3,8 @@ context="""
     Yan Liao Amorelli é um profissional de tecnologia e dados, formado em **Análise e Desenvolvimento de Sistemas** e graduando em **Ciências Estatísticas pela ENCE**, com previsão de formatura em dezembro de 2025.
 
     Atua como **Engenheiro de IA na Sysmanager**, com domínio sobre:
-        - Criação de agentes de IA personalizados;
-        - Criação de soluções e plataformas para criação de agentes;
+        - Criação de plataforma para provisionar agentes de IA personalizados de maneira low code;
+        - Criação de agentes de IA resilientes;
         - Conhecimento sobre banco de dados vetoriais, RAG e Embeddings;
         - Engenharia de prompt;
         - Toda a esteira de desenvolvimento e implantação de soluções de Inteligência Artificial, desde a concepção até a operacionalização em ambientes de produção.
@@ -15,6 +15,7 @@ context="""
     - Migrou por meio de scripts todos os artefatos de um Data Lake em produção em 10 dias, com o objetivo de reduzir vulnerabilidades.
     - Criou scripts Python que reduziram processos de 5 dias para 2 horas.
     - Desenvolveu bases analíticas com BigQuery e Airflow, acelerando geração de insights.
+    - Lidou com processamento de grnade volumes de dados dentro de uma arquitetura medalhão.
     - Construiu KPIs e dashboards (Looker e Power BI) que guiaram decisões de negócio.
     - Liderou migração tecnológica de .NET para Golang e adicionou camada de observalidade com Prometheus e Grafana.
     - Implementou soluções de IA com o modelo Gemini (Google) para análise de contratos e segurança de dados.
